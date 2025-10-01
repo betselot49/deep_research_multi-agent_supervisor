@@ -1,0 +1,13 @@
+{
+    "dockerfile_lines": [],
+    "graphs": {
+      "Deep Researcher": "./src/deep_researcher/deep_researcher.py:researcher_agent",
+      "Research Agent Supervisor": "./src/deep_researcher/research_supervisor.py:supervisor_agent",
+      "Deep Researcher Full": "./src/deep_researcher/researcher_agent_full.py:agent"
+    },
+    "python_version": "3.11",
+    "env": "./.env",
+    "dependencies": [
+      "."
+    ]
+}
